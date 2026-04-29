@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #0e150e;
+  --color-surface: #1a1f1a;
+  --color-surface-hover: #242b24;
+  --color-primary: #10b981;
+  --color-primary-hover: #059669;
+  --color-secondary: #3b82f6;
+  --color-border: #2f372e;
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-[#dde5d9] antialiased font-sans;
+  }
+}
+
+.glass-panel {
+  @apply bg-[#161d16]/70 backdrop-blur-xl border border-border;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2f372e;
+  border-radius: 10px;
+}
